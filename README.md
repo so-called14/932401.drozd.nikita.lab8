@@ -25,6 +25,10 @@
 - PUT	/api/photos/:id -	изменить фото
 - DELETE	/api/photos/:id -	удалить фото
 
+## ER-диаграмма в нотации баркера
+<img width="580" height="204" alt="8 лаба" src="https://github.com/user-attachments/assets/42d2a1dc-0ded-4ae8-a66c-92271000b128" />
+
+
 ## Как запустить проект
 1. Установите Node.js
 2. Установите зависимости (пакеты):
