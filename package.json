@@ -1,0 +1,14 @@
+{
+  "name": "web-lab-8",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "better-sqlite3": "^11.0.0"
+  }
+}
